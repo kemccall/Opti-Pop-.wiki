@@ -3,7 +3,7 @@
 
 ## Process
 
-1.	The Opti-Pop! will be mounted to the wall directly behind the popcorn kettle. It will be a small removeable device mounted in such a manner as to not damage the wall (Velcro?).
+1.	The Opti-Pop! will be mounted to the wall directly behind the popcorn kettle. It will be a small removable device mounted in such a manner as to not damage the wall (Velcro?).
 2.	The IR sensor senses the temperature as it begins to rise. The popcorn begins to pop at about 450°F. 
 3.	The Arduino (? TBD) records the peak (highest) temperature. 
 4.	When the kettle is turned off, the temperature begins to decrease. The Arduino compares this decreasing temperature to the previously recorded highest temperature. 
